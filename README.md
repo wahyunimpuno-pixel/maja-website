@@ -3,7 +3,8 @@
 **Tagline:** Connecting Resources. Enabling Opportunities.  
 **Design Direction:** Modern Supply Chain Technology  
 **Languages:** Bahasa Indonesia (`id`), English (`en`), Simplified Chinese (`zh`)  
-**Direct Business Phone / WhatsApp:** `+62 855-7320-054` (`https://wa.me/628557320054`)
+**Direct Business Phone / WhatsApp:** `+62 855-7320-054` (`https://wa.me/628557320054`)  
+**Live Website:** `https://wahyunimpuno-pixel.github.io/maja-website/`
 
 ## Structure
 

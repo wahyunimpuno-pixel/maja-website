@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://wahyunimpuno-pixel.github.io/maja-website/sitemap.xml

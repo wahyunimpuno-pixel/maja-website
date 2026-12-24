@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "MAJA Corporate Website",
+  "platformTarget": "Webflow CMS (Localizable Collections)",
+  "locales": ["id", "en", "zh-Hans"],
+  "collections": [
+    {
+      "slug": "articles",
+      "name": "Articles (Insights)",
+      "localized": true,
+      "fields": [
+        { "slug": "name", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "slug", "type": "Slug", "required": true, "localized": true },
+        { "slug": "category", "type": "Option", "options": ["Procurement", "Spices", "Coffee", "Fisheries", "Agriculture", "Industrial", "Supply Chain", "Compliance", "Strategy"] },
+        { "slug": "excerpt", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "body", "type": "RichText", "required": true, "localized": true },
+        { "slug": "key-takeaways", "type": "RichText", "localized": true },
+        { "slug": "featured-image", "type": "Image", "altLocalized": true },
+        { "slug": "author", "type": "Reference", "targetCollection": "authors" },
+        { "slug": "related-articles", "type": "MultiReference", "targetCollection": "articles" },
+        { "slug": "related-industry", "type": "Reference", "targetCollection": "industries" },
+        { "slug": "publish-date", "type": "DateTime", "required": true },
+        { "slug": "read-time-minutes", "type": "Number" },
+        { "slug": "seo-title", "type": "PlainText", "localized": true },
+        { "slug": "seo-description", "type": "PlainText", "localized": true },
+        { "slug": "tags", "type": "MultiReference", "targetCollection": "tags" }
+      ]
+    },
+    {
+      "slug": "services",
+      "name": "Services (Solutions)",
+      "localized": true,
+      "fields": [
+        { "slug": "name", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "slug", "type": "Slug", "required": true, "localized": true },
+        { "slug": "summary", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "description", "type": "RichText", "localized": true },
+        { "slug": "maturity-stage", "type": "Option", "options": ["Current Capability", "Future Development"] },
+        { "slug": "deliverables", "type": "RichText", "localized": true },
+        { "slug": "sort-order", "type": "Number" },
+        { "slug": "seo-title", "type": "PlainText", "localized": true },
+        { "slug": "seo-description", "type": "PlainText", "localized": true }
+      ]
+    },
+    {
+      "slug": "industries",
+      "name": "Industries",
+      "localized": true,
+      "fields": [
+        { "slug": "name", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "slug", "type": "Slug", "required": true, "localized": true },
+        { "slug": "summary", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "overview", "type": "RichText", "localized": true },
+        { "slug": "sourcing-focus", "type": "RichText", "localized": true },
+        { "slug": "quality-parameters", "type": "RichText", "localized": true },
+        { "slug": "origin-regions", "type": "PlainText", "localized": true },
+        { "slug": "hero-image", "type": "Image", "altLocalized": true },
+        { "slug": "related-articles", "type": "MultiReference", "targetCollection": "articles" },
+        { "slug": "seo-title", "type": "PlainText", "localized": true },
+        { "slug": "seo-description", "type": "PlainText", "localized": true }
+      ]
+    },
+    {
+      "slug": "authors",
+      "name": "Authors (Editorial Desks)",
+      "localized": true,
+      "fields": [
+        { "slug": "name", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "slug", "type": "Slug", "required": true, "localized": false },
+        { "slug": "role", "type": "PlainText", "required": true, "localized": true },
+        { "slug": "focus-area", "type": "PlainText", "localized": true },
+        { "slug": "bio", "type": "RichText", "localized": true }
+      ]
+    }
+  ]
+}
